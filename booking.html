@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>זימון תור | JSport</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="contact">
+  <h2 id="bookingTitle">קביעת אימון</h2>
+
+  <form id="bookingForm">
+    <input id="name" placeholder="שם מלא" required>
+    <input id="phone" placeholder="טלפון" required>
+    <input id="date" type="date" required>
+
+    <select id="time" required>
+      <option value="">בחרי שעה</option>
+      <option>08:00</option>
+      <option>09:00</option>
+      <option>10:00</option>
+      <option>17:00</option>
+      <option>18:00</option>
+      <option>19:00</option>
+    </select>
+
+    <button type="submit">קביעת תור</button>
+  </form>
+
+  <p id="msg"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
+
